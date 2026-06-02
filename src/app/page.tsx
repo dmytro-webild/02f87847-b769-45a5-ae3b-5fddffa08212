@@ -69,23 +69,23 @@ export default function LandingPage() {
       description="Moderne und klassische Herrenhaarschnitte, professionelles Bartstyling und erstklassiger Service im Herzen von Karlsruhe."
       leftCarouselItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/side-view-leather-barber-shop-chair_23-2148242807.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/side-view-leather-barber-shop-chair_23-2148242807.jpg?_wi=1",
           imageAlt: "Luxuriöser Barbershop Innenraum",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/young-man-getting-his-beard-styled-barber_23-2148985723.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-man-getting-his-beard-styled-barber_23-2148985723.jpg?_wi=1",
           imageAlt: "Barber beim Bartrasieren",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/attractive-pensive-man-is-waiting-his-turn-get-haircut-busy-barbershop_613910-21489.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/attractive-pensive-man-is-waiting-his-turn-get-haircut-busy-barbershop_613910-21489.jpg?_wi=1",
           imageAlt: "Moderner Fade-Haarschnitt",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/attractive-man-getting-ready_1153-1518.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/attractive-man-getting-ready_1153-1518.jpg?_wi=1",
           imageAlt: "Almas Barbershop Fassade",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/blue-disposable-razor-blade-with-water-drops_463209-15.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/blue-disposable-razor-blade-with-water-drops_463209-15.jpg?_wi=1",
           imageAlt: "Barber-Werkzeuge auf dem Tresen",
         },
         {
@@ -205,7 +205,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-transgender-wearing-jewelry_23-2149105408.jpg",
             imageAlt: "Herrenhaarschnitt Präzision",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/side-view-leather-barber-shop-chair_23-2148242807.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/side-view-leather-barber-shop-chair_23-2148242807.jpg?_wi=2",
           imageAlt: "men's haircut close up scissors",
         },
         {
@@ -219,7 +219,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/blonde-girl-getting-her-hair-dyeing_23-2148108810.jpg",
             imageAlt: "Barber beim Skin Fade",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/young-man-getting-his-beard-styled-barber_23-2148985723.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-man-getting-his-beard-styled-barber_23-2148985723.jpg?_wi=2",
           imageAlt: "men's haircut close up scissors",
         },
         {
@@ -233,7 +233,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/crop-hands-trimming-beard-man_23-2147778847.jpg",
             imageAlt: "Perfekt gestylter Bart",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/attractive-pensive-man-is-waiting-his-turn-get-haircut-busy-barbershop_613910-21489.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/attractive-pensive-man-is-waiting-his-turn-get-haircut-busy-barbershop_613910-21489.jpg?_wi=2",
           imageAlt: "men's haircut close up scissors",
         },
         {
@@ -247,7 +247,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/barber-trimming-man-beard-with-clipper_23-2148298343.jpg",
             imageAlt: "Barber beim Rasieren",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/attractive-man-getting-ready_1153-1518.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/attractive-man-getting-ready_1153-1518.jpg?_wi=2",
           imageAlt: "men's haircut close up scissors",
         },
         {
@@ -261,7 +261,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/man-getting-haircut-barbershop_23-2148506368.jpg",
             imageAlt: "Barber bei der Beratung",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/blue-disposable-razor-blade-with-water-drops_463209-15.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/blue-disposable-razor-blade-with-water-drops_463209-15.jpg?_wi=2",
           imageAlt: "men's haircut close up scissors",
         },
       ]}
